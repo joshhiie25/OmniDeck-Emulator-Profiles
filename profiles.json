@@ -38,7 +38,7 @@
         "medium": "Probar resolución de renderizado 2× PSP",
         "high": "Probar resolución de renderizado 3× PSP y ajustar por juego"
       },
-      "validation": "Patapon inició en AYN Thor. Panel auxiliar, regreso y cierre del proceso verificados"
+      "validation": "Patapon en AYN Thor con PPSSPP 2.0.1: sesión a 3×, ajuste guardado a 2× conservado, panel auxiliar y cierre del proceso verificados"
     },
     "com.flycast.emulator": {
       "name": "Flycast",
