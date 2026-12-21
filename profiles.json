@@ -57,7 +57,7 @@
         "medium": "Usar el perfil predeterminado y ajustar la resolución por juego",
         "high": "Probar resolución más alta después de comprobar la compatibilidad del perfil"
       },
-      "validation": "Mario Kart 64 inició desde la biblioteca del emulador. Panel auxiliar, regreso y salida del proceso observados en AYN Thor"
+      "validation": "Mario Kart 64 inició directamente desde OmniDeck con Mupen64Plus AE 3.0.246. Panel auxiliar, regreso y cierre del proceso verificados en AYN Thor"
     },
     "org.ppsspp.ppsspp": {
       "name": "PPSSPP",
