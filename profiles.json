@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "tiers": {
+    "low": "Gama baja",
+    "medium": "Gama media",
+    "high": "Gama alta"
+  },
+  "emulators": {
+    "org.azahar_emu.azahar": {
+      "name": "Azahar",
+      "permissions": ["Acceso a todos los archivos compartidos, requerido por la edición de Android probada"],
+      "folders": ["Carpeta de usuario de Azahar", "Carpeta de juegos de Nintendo 3DS"],
+      "display": "dual",
+      "profiles": {
+        "low": "Resolución interna 1×",
+        "medium": "Comenzar en 2× y volver a 1× si baja la velocidad",
+        "high": "Comenzar en 3× y ajustar por juego"
+      },
+      "validation": "2048 3DS inició en ambos paneles de AYN Thor y el botón cerró el proceso"
+    },
+    "me.magnum.melonds": {
+      "name": "melonDS",
+      "permissions": ["Seleccionar la carpeta de ROMs con el selector de Android"],
+      "folders": ["Carpeta de juegos de Nintendo DS"],
+      "display": "dual",
+      "profiles": {
+        "low": "Resolución nativa",
+        "medium": "Comenzar con resolución nativa y ajustar por juego",
+        "high": "Probar escalado si el renderizador activo lo admite"
+      },
+      "validation": "Digimon Xros Wars Blue iniciado y cierre del proceso confirmado en AYN Thor"
+    },
+    "me.magnum.melondualds": {
+      "name": "WatermelonDS",
+      "permissions": ["Seleccionar la carpeta de ROMs con el selector de Android"],
+      "folders": ["Carpeta de juegos de Nintendo DS"],
+      "display": "dual",
+      "profiles": {
+        "low": "Resolución nativa",
+        "medium": "Comenzar con resolución nativa",
+        "high": "Ajustar el escalado por juego si el renderizador lo admite"
+      },
+      "validation": "Digimon Xros Wars Blue y regreso a OmniDeck verificados en AYN Thor"
+    },
+    "info.cemu.cemu": {
+      "name": "Cemu",
+      "permissions": ["Autorizar la carpeta de juegos en el selector de Android cuando Cemu lo pida"],
+      "folders": ["Carpeta de juegos de Wii U", "Carpeta de datos de Cemu"],
+      "display": "variant-dependent",
+      "profiles": {
+        "low": "Usar la resolución predeterminada del juego y medir el rendimiento",
+        "medium": "Usar la resolución predeterminada del juego como punto de partida",
+        "high": "Probar un paquete gráfico por juego y comparar el rendimiento"
+      },
+      "validation": "The Wind Waker HD, panel auxiliar y cierre verificados en Cemu estándar para Android"
+    }
+  }
+}
