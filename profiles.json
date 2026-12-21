@@ -11,6 +11,18 @@
     "high": { "scale": "Original", "smooth": true }
   },
   "emulators": {
+    "org.mupen64plusae.v3.alpha": {
+      "name": "Mupen64Plus AE",
+      "permissions": ["Seleccionar la carpeta de ROMs en Android"],
+      "folders": ["Carpeta de juegos Nintendo 64"],
+      "display": "single",
+      "profiles": {
+        "low": "Empezar con el perfil de emulación predeterminado y resolución nativa",
+        "medium": "Usar el perfil predeterminado y ajustar la resolución por juego",
+        "high": "Probar resolución más alta después de comprobar la compatibilidad del perfil"
+      },
+      "validation": "Mario Kart 64 inició desde la biblioteca del emulador. Panel auxiliar, regreso y salida del proceso observados en AYN Thor"
+    },
     "org.ppsspp.ppsspp": {
       "name": "PPSSPP",
       "permissions": ["Autorizar la carpeta Memory Stick si se elige almacenamiento compartido"],
