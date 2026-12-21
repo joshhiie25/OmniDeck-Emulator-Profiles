@@ -11,6 +11,18 @@
     "high": { "scale": "Original", "smooth": true }
   },
   "emulators": {
+    "xyz.aethersx2.android": {
+      "name": "AetherSX2 / NetherSX2",
+      "permissions": ["Autorizar la carpeta de juegos con el selector de Android"],
+      "folders": ["Carpeta de juegos de PS2", "BIOS de PS2 que se importa desde el asistente del emulador"],
+      "display": "single",
+      "profiles": {
+        "low": "Empezar con los ajustes seguros y resolución nativa",
+        "medium": "Usar los ajustes seguros y probar 2× si se mantiene la velocidad",
+        "high": "Usar los ajustes seguros y ajustar la resolución por juego"
+      },
+      "validation": "Onimusha 2 llegó al selector de idioma desde OmniDeck con NetherSX2 v2.2n-4248. Panel auxiliar, regreso y cierre del proceso verificados en AYN Thor"
+    },
     "org.dolphinemu.dolphinemu": {
       "name": "Dolphin",
       "permissions": ["OmniDeck concede lectura al archivo seleccionado durante la sesión", "Si usas la biblioteca de Dolphin, selecciona la carpeta de juegos en Android"],
