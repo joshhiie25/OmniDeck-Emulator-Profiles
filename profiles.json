@@ -11,6 +11,30 @@
     "high": { "scale": "Original", "smooth": true }
   },
   "emulators": {
+    "org.ppsspp.ppsspp": {
+      "name": "PPSSPP",
+      "permissions": ["Autorizar la carpeta Memory Stick si se elige almacenamiento compartido"],
+      "folders": ["Carpeta de juegos PSP", "Memory Stick de PPSSPP"],
+      "display": "single",
+      "profiles": {
+        "low": "Empezar en resolución de renderizado 1× PSP",
+        "medium": "Probar resolución de renderizado 2× PSP",
+        "high": "Probar resolución de renderizado 3× PSP y ajustar por juego"
+      },
+      "validation": "Patapon inició en AYN Thor. Panel auxiliar, regreso y cierre del proceso verificados"
+    },
+    "com.flycast.emulator": {
+      "name": "Flycast",
+      "permissions": ["Autorizar la carpeta de contenido en el selector de Android si se agrega desde Flycast"],
+      "folders": ["Carpeta de juegos Dreamcast, Naomi o Atomiswave", "Carpeta de datos de Flycast"],
+      "display": "single",
+      "profiles": {
+        "low": "Empezar con resolución nativa y medir",
+        "medium": "Conservar la resolución nativa para Naomi o Atomiswave hasta probar cada juego",
+        "high": "Probar mayor resolución interna por juego"
+      },
+      "validation": "Crazy Taxi inició en AYN Thor. Panel auxiliar, regreso y cierre del proceso verificados en Dreamcast"
+    },
     "org.azahar_emu.azahar": {
       "name": "Azahar",
       "permissions": ["Acceso a todos los archivos compartidos, requerido por la edición de Android probada"],
