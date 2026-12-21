@@ -13,4 +13,5 @@ El archivo contiene datos y recomendaciones. OmniDeck solo debe aplicar cambios 
 - `permissions` y `folders` describen los requisitos.
 - `display` admite `single`, `dual` y `variant-dependent`.
 - `profiles` contiene recomendaciones para las tres gamas.
+- `integratedDefaults` contiene escala y filtrado iniciales para los núcleos de OmniDeck. Los ajustes guardados por el usuario tienen prioridad.
 - `validation` describe el alcance de la prueba realizada.

@@ -5,6 +5,11 @@
     "medium": "Gama media",
     "high": "Gama alta"
   },
+  "integratedDefaults": {
+    "low": { "scale": "Original", "smooth": false },
+    "medium": { "scale": "Integer", "smooth": false },
+    "high": { "scale": "Original", "smooth": true }
+  },
   "emulators": {
     "org.azahar_emu.azahar": {
       "name": "Azahar",
