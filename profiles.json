@@ -11,6 +11,18 @@
     "high": { "scale": "Original", "smooth": true }
   },
   "emulators": {
+    "com.seleuco.mame4d2024": {
+      "name": "MAME4droid (Current)",
+      "permissions": ["Autorizar la carpeta de juegos arcade en el selector de Android"],
+      "folders": ["Carpeta de ROMs del conjunto compatible con la versión instalada"],
+      "display": "single",
+      "profiles": {
+        "low": "Empezar con los ajustes predeterminados y probar cada juego",
+        "medium": "Usar los ajustes predeterminados y ajustar la imagen por juego",
+        "high": "Probar filtros de vídeo por juego y comprobar la velocidad"
+      },
+      "validation": "Hyper Pacman arrancó desde OmniDeck con MAME4droid Current 1.41.2. Panel auxiliar, regreso y cierre del proceso verificados en AYN Thor. El ZIP local de 1941 tenía archivos requeridos ausentes"
+    },
     "xyz.aethersx2.android": {
       "name": "AetherSX2 / NetherSX2",
       "permissions": ["Autorizar la carpeta de juegos con el selector de Android"],
