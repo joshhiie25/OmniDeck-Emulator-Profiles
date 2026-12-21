@@ -11,6 +11,18 @@
     "high": { "scale": "Original", "smooth": true }
   },
   "emulators": {
+    "org.dolphinemu.dolphinemu": {
+      "name": "Dolphin",
+      "permissions": ["OmniDeck concede lectura al archivo seleccionado durante la sesión", "Si usas la biblioteca de Dolphin, selecciona la carpeta de juegos en Android"],
+      "folders": ["Carpeta de juegos de GameCube", "Carpeta de juegos de Wii"],
+      "display": "single",
+      "profiles": {
+        "low": "Empezar con resolución interna nativa",
+        "medium": "Probar resolución interna 2× por juego",
+        "high": "Probar resolución interna 3× y ajustar según la velocidad del juego"
+      },
+      "validation": "Mario Party 9 arrancó desde OmniDeck con Dolphin 2609b abierto en segundo plano. Panel auxiliar, regreso y cierre del proceso verificados en AYN Thor"
+    },
     "org.mupen64plusae.v3.alpha": {
       "name": "Mupen64Plus AE",
       "permissions": ["Seleccionar la carpeta de ROMs en Android"],
