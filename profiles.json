@@ -42,6 +42,18 @@
       },
       "validation": "Digimon Xros Wars Blue y regreso a OmniDeck verificados en AYN Thor"
     },
+    "info.cemu.cemuplus": {
+      "name": "Cemu Plus",
+      "permissions": ["Autorizar la carpeta de juegos en el selector de Android cuando Cemu Plus lo pida"],
+      "folders": ["Carpeta de juegos de Wii U", "Carpeta de datos de Cemu Plus"],
+      "display": "dual",
+      "profiles": {
+        "low": "Conservar la resolución predeterminada del juego",
+        "medium": "Comenzar sin escalado adicional y medir el rendimiento",
+        "high": "Ajustar la resolución por juego después de comprobar la velocidad"
+      },
+      "validation": "The Wind Waker HD en ambos paneles con el GamePad habilitado. Botón circular y cierre de ambos procesos verificados en AYN Thor con Cemu Plus 0.4.1"
+    },
     "info.cemu.cemu": {
       "name": "Cemu",
       "permissions": ["Autorizar la carpeta de juegos en el selector de Android cuando Cemu lo pida"],
