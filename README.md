@@ -14,4 +14,5 @@ El archivo contiene datos y recomendaciones. OmniDeck solo debe aplicar cambios 
 - `display` admite `single`, `dual` y `variant-dependent`.
 - `profiles` contiene recomendaciones para las tres gamas.
 - `integratedDefaults` contiene escala y filtrado iniciales para los núcleos de OmniDeck. Los ajustes guardados por el usuario tienen prioridad.
+- `launchSettings` contiene parámetros de inicio admitidos por integraciones de OmniDeck. PPSSPP 2.0.1 o posterior puede usar `resolutionScale` para una sesión si se activa el perfil desde su ficha.
 - `validation` describe el alcance de la prueba realizada.

@@ -28,6 +28,11 @@
       "permissions": ["Autorizar la carpeta Memory Stick si se elige almacenamiento compartido"],
       "folders": ["Carpeta de juegos PSP", "Memory Stick de PPSSPP"],
       "display": "single",
+      "launchSettings": {
+        "low": { "resolutionScale": 1 },
+        "medium": { "resolutionScale": 2 },
+        "high": { "resolutionScale": 3 }
+      },
       "profiles": {
         "low": "Empezar en resolución de renderizado 1× PSP",
         "medium": "Probar resolución de renderizado 2× PSP",
